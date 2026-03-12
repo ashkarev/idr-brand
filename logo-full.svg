@@ -1,0 +1,12 @@
+<svg width="500" height="120" viewBox="0 0 500 120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Logo Icon -->
+  <g transform="translate(10, 10) scale(0.5)">
+    <path d="M100 30 L160 65 L160 135 L100 170 L40 135 L40 65 Z" fill="none" stroke="#ff6a00" stroke-width="12"/>
+    <path d="M100 30 L100 170" fill="none" stroke="#ff6a00" stroke-width="6" stroke-opacity="0.6"/>
+    <path d="M40 65 L160 135" fill="none" stroke="#ff6a00" stroke-width="6" stroke-opacity="0.6"/>
+    <path d="M160 65 L40 135" fill="none" stroke="#ff6a00" stroke-width="6" stroke-opacity="0.6"/>
+    <rect x="85" y="85" width="30" height="30" fill="#000000" rx="4"/>
+  </g>
+  <!-- Text -->
+  <text x="120" y="75" font-family="Inter, sans-serif" font-weight="700" font-size="36" fill="#000000">Institute of Digital Risk</text>
+</svg>
